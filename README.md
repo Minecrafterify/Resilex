@@ -6,7 +6,7 @@ Resilex is a standalone regex engine that behaves like Python's re where the syn
 
 Regular patterns run on an ordered Thompson NFA, so you get linear time for a fixed pattern and no catastrophic backtracking on patterns like `(a+)+b`. Patterns with backreferences or variable width lookbehind use a separate bounded backtracking matcher instead, and those can run into the work limit.
 
-> Quick heads up: this is for learning, experimenting, and keeping execution bounded. It's not fast, and it's not meant to replace Python's built in re.
+> Noted:- this is for learning, experimenting, and keeping execution bounded. It's not fast, and it's not meant to replace Python's built in re.
 
 ## Installation
 
